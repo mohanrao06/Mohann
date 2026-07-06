@@ -148,3 +148,4 @@ That's it. Every component reads from the `data/` and `services/` layers, so you
 ## 📄 License
 
 MIT — feel free to use this as a starting point for your own portfolio.
+# Mohann
