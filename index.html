@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+
+    <!-- Primary Meta Tags -->
+    <title>Gedala Mohan Rao — Full Stack Developer & ML Engineer</title>
+    <meta
+      name="title"
+      content="Gedala Mohan Rao — Full Stack Developer & ML Engineer"
+    />
+    <meta
+      name="description"
+      content="Portfolio of Gedala Mohan Rao — B.Tech CS at LPU. Full Stack MERN Developer, Machine Learning Engineer, and Data Science Enthusiast building clean, thoughtful software."
+    />
+    <meta
+      name="keywords"
+      content="Gedala Mohan Rao, MERN developer, full stack developer, machine learning, data science, LPU, portfolio, software engineer"
+    />
+    <meta name="author" content="Gedala Mohan Rao" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-domain.com/" />
+    <meta
+      property="og:title"
+      content="Gedala Mohan Rao — Full Stack Developer & ML Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio of Gedala Mohan Rao — Full Stack MERN Developer and Machine Learning Engineer."
+    />
+    <meta property="og:image" content="/og-image.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://your-domain.com/" />
+    <meta
+      property="twitter:title"
+      content="Gedala Mohan Rao — Full Stack Developer & ML Engineer"
+    />
+    <meta
+      property="twitter:description"
+      content="Portfolio of Gedala Mohan Rao — Full Stack MERN Developer and Machine Learning Engineer."
+    />
+    <meta property="twitter:image" content="/og-image.png" />
+
+    <!-- Preconnect to Google Fonts for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Apply theme before paint to avoid flash. Runs synchronously.
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored || (prefersDark ? 'dark' : 'light');
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {
+          /* noop */
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-bg text-text antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="g8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="cpuGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g8)"/>
+  <g fill="none" stroke="#0F766E" stroke-width="2">
+    <rect x="70" y="70" width="660" height="360" rx="24" stroke-opacity="0.22"/>
+    <rect x="96" y="96" width="320" height="118" rx="16" fill="#FFFFFF" fill-opacity="0.55" stroke-opacity="0.18"/>
+    <rect x="96" y="230" width="320" height="176" rx="16" fill="#FFFFFF" fill-opacity="0.38" stroke-opacity="0.18"/>
+    <rect x="444" y="96" width="260" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.44" stroke-opacity="0.18"/>
+  </g>
+  <g transform="translate(122 124)">
+    <text x="0" y="0" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#0F766E">Scheduling Algorithms</text>
+    <g transform="translate(0 24)" fill="none">
+      <rect x="0" y="0" width="264" height="20" rx="10" fill="#E2E8F0"/>
+      <rect x="0" y="0" width="168" height="20" rx="10" fill="#22C55E" fill-opacity="0.8"/>
+      <text x="278" y="15" font-family="Inter, sans-serif" font-size="12" fill="#334155">FCFS</text>
+    </g>
+    <g transform="translate(0 54)" fill="none">
+      <rect x="0" y="0" width="264" height="20" rx="10" fill="#E2E8F0"/>
+      <rect x="0" y="0" width="128" height="20" rx="10" fill="#38BDF8" fill-opacity="0.82"/>
+      <text x="278" y="15" font-family="Inter, sans-serif" font-size="12" fill="#334155">SJF</text>
+    </g>
+    <g transform="translate(0 84)" fill="none">
+      <rect x="0" y="0" width="264" height="20" rx="10" fill="#E2E8F0"/>
+      <rect x="0" y="0" width="196" height="20" rx="10" fill="#14B8A6" fill-opacity="0.82"/>
+      <text x="278" y="15" font-family="Inter, sans-serif" font-size="12" fill="#334155">Round Robin</text>
+    </g>
+  </g>
+  <g transform="translate(470 122)">
+    <text x="0" y="0" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#0F766E">Live Monitoring</text>
+    <g transform="translate(0 22)">
+      <rect x="0" y="0" width="210" height="62" rx="14" fill="#0F172A" fill-opacity="0.92"/>
+      <circle cx="30" cy="31" r="14" fill="#22C55E" fill-opacity="0.15"/>
+      <path d="M22 31h16l4-10 5 20 4-10h17" fill="none" stroke="url(#cpuGlow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="26" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">CPU</text>
+      <text x="58" y="44" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">84%</text>
+    </g>
+    <g transform="translate(0 98)">
+      <rect x="0" y="0" width="210" height="62" rx="14" fill="#0F172A" fill-opacity="0.92"/>
+      <circle cx="30" cy="31" r="14" fill="#38BDF8" fill-opacity="0.15"/>
+      <path d="M21 40h8v-18h5v18h8v-10h5v10" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="26" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Memory</text>
+      <text x="58" y="44" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">67%</text>
+    </g>
+    <g transform="translate(0 174)">
+      <rect x="0" y="0" width="210" height="62" rx="14" fill="#0F172A" fill-opacity="0.92"/>
+      <circle cx="30" cy="31" r="14" fill="#F59E0B" fill-opacity="0.15"/>
+      <path d="M21 31h18M30 22v18" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+      <text x="58" y="26" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Storage</text>
+      <text x="58" y="44" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">91%</text>
+    </g>
+  </g>
+  <text x="400" y="446" font-family="Inter, sans-serif" font-size="14" fill="#64748B" text-anchor="middle" font-weight="500">Process Visualization Tool · Project Preview</text>
+</svg>
